@@ -1,0 +1,6 @@
+eclipse-sumo>=1.20
+traci>=1.20
+pandas>=2.0
+plotly>=5.18
+streamlit>=1.37
+pytest>=8.0
