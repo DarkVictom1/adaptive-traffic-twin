@@ -1,0 +1,30 @@
+{
+  "profile": "rush",
+  "duration_s": 3600,
+  "runs": [
+    {
+      "mode": "static",
+      "trips": 799,
+      "avg_wait_s": 8.96,
+      "avg_travel_s": 60.67,
+      "lamp_kwh": 1.2,
+      "early_switches": 0,
+      "alerts": 0
+    },
+    {
+      "mode": "adaptive",
+      "trips": 799,
+      "avg_wait_s": 3.3,
+      "avg_travel_s": 55.16,
+      "lamp_kwh": 1.2,
+      "early_switches": 239,
+      "alerts": 0
+    }
+  ],
+  "comparison": {
+    "wait_reduction_pct": 63.2,
+    "throughput_delta_trips": 0,
+    "lamp_kwh_saved": 0.0,
+    "lamp_energy_reduction_pct": 0.0
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Approach edges (X2c) carry traffic into J0; exit edges (c2X) carry it away.
+     Edge ids are used by the controller and the route generator. -->
+<edges>
+    <edge id="n2c" from="N" to="J0" numLanes="1" speed="13.89"/>
+    <edge id="s2c" from="S" to="J0" numLanes="1" speed="13.89"/>
+    <edge id="e2c" from="E" to="J0" numLanes="1" speed="13.89"/>
+    <edge id="w2c" from="W" to="J0" numLanes="1" speed="13.89"/>
+    <edge id="c2n" from="J0" to="N" numLanes="1" speed="13.89"/>
+    <edge id="c2s" from="J0" to="S" numLanes="1" speed="13.89"/>
+    <edge id="c2e" from="J0" to="E" numLanes="1" speed="13.89"/>
+    <edge id="c2w" from="J0" to="W" numLanes="1" speed="13.89"/>
+</edges>

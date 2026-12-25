@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Single four-arm signalised intersection J0 with four approach nodes. -->
+<nodes>
+    <node id="J0" x="0.00"   y="0.00"   type="traffic_light"/>
+    <node id="N"  x="0.00"   y="300.00" type="unregulated"/>
+    <node id="S"  x="0.00"   y="-300.00" type="unregulated"/>
+    <node id="E"  x="300.00" y="0.00"   type="unregulated"/>
+    <node id="W"  x="-300.00" y="0.00"  type="unregulated"/>
+</nodes>
